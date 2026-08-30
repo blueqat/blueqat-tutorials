@@ -32,6 +32,7 @@ See [CHANGELOG.md](CHANGELOG.md) for breaking changes and what's new.
 |104.|<a href="tutorial/104_data_reuploading.ipynb">Data Re-uploading: Where a Quantum Classifier's Nonlinearity Comes From</a>|<a href="tutorial/ja/104_data_reuploading.ipynb">日本語</a>|
 |105.|<a href="tutorial/105_quantum_kernels.ipynb">Quantum Kernels: What "More Powerful" Actually Means</a>|<a href="tutorial/ja/105_quantum_kernels.ipynb">日本語</a>|
 |106.|<a href="tutorial/106_barren_plateaus.ipynb">Barren Plateaus: When the Gradient Vanishes Before Training Starts</a>|<a href="tutorial/ja/106_barren_plateaus.ipynb">日本語</a>|
+|107.|<a href="tutorial/107_training_from_shots.ipynb">Training from Shots: What Changes When the Simulator Stops Helping</a>|<a href="tutorial/ja/107_training_from_shots.ipynb">日本語</a>|
 
 2. Optimization Algorithms (QAOA, etc.)
 --------------------

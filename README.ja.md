@@ -32,6 +32,7 @@ English version is available at [README.md](README.md).
 |104.|<a href="tutorial/ja/104_data_reuploading.ipynb">データ再入力：量子分類器の非線形性はどこから来るのか</a>|
 |105.|<a href="tutorial/ja/105_quantum_kernels.ipynb">量子カーネル：「強い」とは実際どういうことか</a>|
 |106.|<a href="tutorial/ja/106_barren_plateaus.ipynb">Barren Plateau：学習が始まる前に勾配が消えるとき</a>|
+|107.|<a href="tutorial/ja/107_training_from_shots.ipynb">ショットから学習する：シミュレータの助けが無くなると何が変わるか</a>|
 
 2. 最適化アルゴリズム(QAOAなど)
 --------------------
