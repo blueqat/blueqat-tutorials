@@ -29,6 +29,9 @@ See [CHANGELOG.md](CHANGELOG.md) for breaking changes and what's new.
 |101.|<a href="tutorial/101_qcbm.ipynb">Quantum Circuit Born Machine</a>|<a href="tutorial/ja/101_qcbm.ipynb">日本語</a>|
 |102.|<a href="tutorial/102_ttn_mps.ipynb">Tree Tensor Network and Matrix Product State</a>|<a href="tutorial/ja/102_ttn_mps.ipynb">日本語</a>|
 |103.|<a href="tutorial/103_qcnn.ipynb">Quantum Convolutional Neural Network</a>|<a href="tutorial/ja/103_qcnn.ipynb">日本語</a>|
+|104.|<a href="tutorial/104_data_reuploading.ipynb">Data Re-uploading: Where a Quantum Classifier's Nonlinearity Comes From</a>|<a href="tutorial/ja/104_data_reuploading.ipynb">日本語</a>|
+|105.|<a href="tutorial/105_quantum_kernels.ipynb">Quantum Kernels: What "More Powerful" Actually Means</a>|<a href="tutorial/ja/105_quantum_kernels.ipynb">日本語</a>|
+|106.|<a href="tutorial/106_barren_plateaus.ipynb">Barren Plateaus: When the Gradient Vanishes Before Training Starts</a>|<a href="tutorial/ja/106_barren_plateaus.ipynb">日本語</a>|
 
 2. Optimization Algorithms (QAOA, etc.)
 --------------------
@@ -45,6 +48,9 @@ See [CHANGELOG.md](CHANGELOG.md) for breaking changes and what's new.
 |207.|<a href="tutorial/207_setpacking.ipynb">Set Packing</a>|<a href="tutorial/ja/207_setpacking.ipynb">日本語</a>|
 |208.|<a href="tutorial/208_vertexcover.ipynb">Vertext Cover</a>|<a href="tutorial/ja/208_vertexcover.ipynb">日本語</a>|
 |209.|<a href="tutorial/209_grover_adaptive_qubo.ipynb">Grover Adaptive Search for QUBO</a>|<a href="tutorial/ja/209_grover_adaptive_qubo.ipynb">日本語</a>|
+|210.|<a href="tutorial/210_reproducibility_seed.ipynb">Reproducibility: Why the Same Code Gives Different Numbers</a>|<a href="tutorial/ja/210_reproducibility_seed.ipynb">日本語</a>|
+|211.|<a href="tutorial/211_penalty_weights.ipynb">Penalty Weights: When a Constrained QUBO Quietly Returns an Infeasible Answer</a>|<a href="tutorial/ja/211_penalty_weights.ipynb">日本語</a>|
+|212.|<a href="tutorial/212_qaoa_depth_landscape.ipynb">How Deep Does QAOA Need to Be?</a>|<a href="tutorial/ja/212_qaoa_depth_landscape.ipynb">日本語</a>|
 
 3. FTQC Algorithms
 --------------------
@@ -66,7 +72,7 @@ See [CHANGELOG.md](CHANGELOG.md) for breaking changes and what's new.
 4. Shor's Algorithm
 --------------------
 
-The theory notebook (400) plus a from-scratch series (401-405) building a working implementation of Shor's algorithm from the ground up, one arithmetic building block at a time, and running it end to end.
+The theory notebook (400) plus a from-scratch series (401-405) building a working implementation of Shor's algorithm from the ground up, one arithmetic building block at a time, and running it end to end. 406 then rebuilds the same computation with an optimized circuit that factors 15 in 11 qubits on a CPU, 407 points the same construction at the discrete logarithm, and 408 reproduces a recent "factoring with six qubits" result and measures where it stops working.
 
 |No.|Title|日本語|
 |:---|:---|:---|
@@ -76,6 +82,9 @@ The theory notebook (400) plus a from-scratch series (401-405) building a workin
 |403.|<a href="tutorial/403_shor_scratch_controlled_multiplier.ipynb">From Scratch Part 3: Controlled Modular Multiplication</a>|<a href="tutorial/ja/403_shor_scratch_controlled_multiplier.ipynb">日本語</a>|
 |404.|<a href="tutorial/404_shor_scratch_modular_exponentiation.ipynb">From Scratch Part 4: Modular Exponentiation</a>|<a href="tutorial/ja/404_shor_scratch_modular_exponentiation.ipynb">日本語</a>|
 |405.|<a href="tutorial/405_shor_full_algorithm.ipynb">From Scratch Part 5: The Full Algorithm (Phase Estimation, Inverse QFT, Continued Fractions)</a>|<a href="tutorial/ja/405_shor_full_algorithm.ipynb">日本語</a>|
+|406.|<a href="tutorial/406_shor_2n_plus_3.ipynb">Shor in 2n+3 Qubits: What Circuit Optimisation Actually Buys</a>|<a href="tutorial/ja/406_shor_2n_plus_3.ipynb">日本語</a>|
+|407.|<a href="tutorial/407_shor_discrete_log.ipynb">Shor's Algorithm for Discrete Logarithms</a>|<a href="tutorial/ja/407_shor_discrete_log.ipynb">日本語</a>|
+|408.|<a href="tutorial/408_vqf_schnorr_qaoa.ipynb">Factoring 1591 on Six Qubits — and Why That Number Is Not the Interesting One</a>|<a href="tutorial/ja/408_vqf_schnorr_qaoa.ipynb">日本語</a>|
 
 5. Quantum Chemistry
 --------------------

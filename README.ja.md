@@ -29,6 +29,9 @@ English version is available at [README.md](README.md).
 |101.|<a href="tutorial/ja/101_qcbm.ipynb">量子回路ボルンマシン</a>|
 |102.|<a href="tutorial/ja/102_ttn_mps.ipynb">木構造テンソルネットワークと行列積状態</a>|
 |103.|<a href="tutorial/ja/103_qcnn.ipynb">量子畳み込みニューラルネットワーク</a>|
+|104.|<a href="tutorial/ja/104_data_reuploading.ipynb">データ再入力：量子分類器の非線形性はどこから来るのか</a>|
+|105.|<a href="tutorial/ja/105_quantum_kernels.ipynb">量子カーネル：「強い」とは実際どういうことか</a>|
+|106.|<a href="tutorial/ja/106_barren_plateaus.ipynb">Barren Plateau：学習が始まる前に勾配が消えるとき</a>|
 
 2. 最適化アルゴリズム(QAOAなど)
 --------------------
@@ -45,6 +48,9 @@ English version is available at [README.md](README.md).
 |207.|<a href="tutorial/ja/207_setpacking.ipynb">集合パッキング問題</a>|
 |208.|<a href="tutorial/ja/208_vertexcover.ipynb">頂点被覆問題</a>|
 |209.|<a href="tutorial/ja/209_grover_adaptive_qubo.ipynb">QUBOに対するグローバー適応探索</a>|
+|210.|<a href="tutorial/ja/210_reproducibility_seed.ipynb">再現性：同じコードで数字が変わる理由</a>|
+|211.|<a href="tutorial/ja/211_penalty_weights.ipynb">ペナルティ係数：制約付きQUBOが黙って実行不可能な答えを返すとき</a>|
+|212.|<a href="tutorial/ja/212_qaoa_depth_landscape.ipynb">QAOAはどれくらい深くする必要があるのか</a>|
 
 3. FTQCアルゴリズム
 --------------------
@@ -66,7 +72,7 @@ English version is available at [README.md](README.md).
 4. ショアのアルゴリズム
 --------------------
 
-理論解説(400)と、ショアのアルゴリズムの実際に動く実装を算術演算の部品から少しずつ積み上げ最後まで実行する、ゼロから作るシリーズ(401〜405)です。
+理論解説(400)と、ショアのアルゴリズムの実際に動く実装を算術演算の部品から少しずつ積み上げ最後まで実行する、ゼロから作るシリーズ(401〜405)です。406では同じ計算を最適化された回路で組み直し、15の因数分解を11量子ビット・CPUで実行します。407は同じ構成を離散対数に向け、408は最近の「6量子ビットで分解した」という結果を再現して、それがどこで通用しなくなるかを実測します。
 
 |No.|タイトル|
 |:---|:---|
@@ -76,6 +82,9 @@ English version is available at [README.md](README.md).
 |403.|<a href="tutorial/ja/403_shor_scratch_controlled_multiplier.ipynb">ゼロから作る 第3回: 制御剰余乗算</a>|
 |404.|<a href="tutorial/ja/404_shor_scratch_modular_exponentiation.ipynb">ゼロから作る 第4回: べき剰余</a>|
 |405.|<a href="tutorial/ja/405_shor_full_algorithm.ipynb">ゼロから作る 第5回: 完全なアルゴリズム(位相推定・逆QFT・連分数展開)</a>|
+|406.|<a href="tutorial/ja/406_shor_2n_plus_3.ipynb">2n+3量子ビットのShor：回路の最適化が実際に何を買うのか</a>|
+|407.|<a href="tutorial/ja/407_shor_discrete_log.ipynb">離散対数に対するShorのアルゴリズム</a>|
+|408.|<a href="tutorial/ja/408_vqf_schnorr_qaoa.ipynb">6量子ビットで1591を分解する — そして、その数字が重要ではない理由</a>|
 
 5. 量子化学
 --------------------
