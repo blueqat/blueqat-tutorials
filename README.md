@@ -68,6 +68,7 @@ See [CHANGELOG.md](CHANGELOG.md) for breaking changes and what's new.
 |308.|<a href="tutorial/308_bernstein-vazirani.ipynb">Bernstein-Vazirani's algorithm</a>|<a href="tutorial/ja/308_bernstein-vazirani.ipynb">日本語</a>|
 |309.|<a href="tutorial/309_simon.ipynb">Simon's algorithm</a>|<a href="tutorial/ja/309_simon.ipynb">日本語</a>|
 |310.|<a href="tutorial/310_four.ipynb">Four Calculations and Modulus</a>|<a href="tutorial/ja/310_four.ipynb">日本語</a>|
+|311.|<a href="tutorial/311_time_evolution_trotter.ipynb">Time Evolution: Simulating a Hamiltonian with Trotter Steps</a>|<a href="tutorial/ja/311_time_evolution_trotter.ipynb">日本語</a>|
 
 4. Shor's Algorithm
 --------------------
@@ -94,6 +95,13 @@ The theory notebook (400) plus a from-scratch series (401-405) building a workin
 |500.|<a href="tutorial/500_chemistry.ipynb">Quantum Chemistry and VQE</a>|<a href="tutorial/ja/500_chemistry.ipynb">日本語</a>|
 |501.|<a href="tutorial/501_homemadeansatz.ipynb">VQE with homemade ansatz</a>|<a href="tutorial/ja/501_homemadeansatz.ipynb">日本語</a>|
 |502.|<a href="tutorial/502_excitedstate.ipynb">Excited state calculation</a>|<a href="tutorial/ja/502_excitedstate.ipynb">日本語</a>|
+
+6. Noise and Decoherence
+--------------------
+
+|No.|Title|日本語|
+|:---|:---|:---|
+|600.|<a href="tutorial/600_quasi_static_and_echo.ipynb">Quasi-Static Noise and the Hahn Echo: When a Channel Is the Wrong Model</a>|<a href="tutorial/ja/600_quasi_static_and_echo.ipynb">日本語</a>|
 
 Licence
 ----------

@@ -2,6 +2,11 @@
 
 日本語版は [CHANGELOG.ja.md](CHANGELOG.ja.md) を参照してください。
 
+## 2026-08-30 — Time evolution, and a new chapter on noise
+
+- `311_time_evolution_trotter.ipynb` — the first tutorial in this repo on Hamiltonian simulation, which is the machinery already running inside QAOA's cost layer and phase estimation's controlled powers. `Circuit.exp_pauli` applies exp(-i theta P) **exactly** for one Pauli product (P^2 = I), so the approximation enters only through non-commuting terms. Measures the Trotter error against exact diagonalisation at 6 qubits: infidelity slopes of -1.92 for first-order splitting and -4.03 for the symmetric one, so eight symmetric steps beat sixty-four asymmetric ones. Then runs 20 qubits, where no exact reference exists and energy conservation becomes the error bar: magnetisation decays 20 -> 9.68 while the energy drifts 0.52%.
+- **New chapter 6, Noise and Decoherence.** `600_quasi_static_and_echo.ipynb` — why a Kraus channel is the wrong model for the dephasing that dominates silicon spin qubits. A dephasing channel is fitted to the measured decay exactly at one point and still disagrees everywhere else (exponential against Gaussian). A Hahn echo then settles it: quasi-static coherence goes 0.005 -> 0.924, the channel goes 0.041 -> 0.028. The reason is memory, and it is why T2* and T2 are different numbers.
+
 ## 2026-08-29 — Five new tutorials: machine learning and optimization
 
 Written with material from the SDK and quantum-research sessions. Every number below was measured on this machine and is reproduced by the notebook that reports it.

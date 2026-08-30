@@ -68,6 +68,7 @@ English version is available at [README.md](README.md).
 |308.|<a href="tutorial/ja/308_bernstein-vazirani.ipynb">バーンスタイン・ヴァジラニのアルゴリズム</a>|
 |309.|<a href="tutorial/ja/309_simon.ipynb">サイモンのアルゴリズム</a>|
 |310.|<a href="tutorial/ja/310_four.ipynb">四則演算と剰余</a>|
+|311.|<a href="tutorial/ja/311_time_evolution_trotter.ipynb">時間発展：Trotter分解によるハミルトニアンのシミュレーション</a>|
 
 4. ショアのアルゴリズム
 --------------------
@@ -94,6 +95,13 @@ English version is available at [README.md](README.md).
 |500.|<a href="tutorial/ja/500_chemistry.ipynb">量子化学とVQE</a>|
 |501.|<a href="tutorial/ja/501_homemadeansatz.ipynb">自作Ansatzを用いたVQE</a>|
 |502.|<a href="tutorial/ja/502_excitedstate.ipynb">励起状態の計算</a>|
+
+6. 雑音とデコヒーレンス
+--------------------
+
+|No.|タイトル|
+|:---|:---|
+|600.|<a href="tutorial/ja/600_quasi_static_and_echo.ipynb">準静的雑音とハーンエコー：チャネルでは表せないとき</a>|
 
 Licence
 ----------
