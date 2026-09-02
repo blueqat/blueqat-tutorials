@@ -33,6 +33,7 @@ See [CHANGELOG.md](CHANGELOG.md) for breaking changes and what's new.
 |105.|<a href="tutorial/105_quantum_kernels.ipynb">Quantum Kernels: What "More Powerful" Actually Means</a>|<a href="tutorial/ja/105_quantum_kernels.ipynb">日本語</a>|
 |106.|<a href="tutorial/106_barren_plateaus.ipynb">Barren Plateaus: When the Gradient Vanishes Before Training Starts</a>|<a href="tutorial/ja/106_barren_plateaus.ipynb">日本語</a>|
 |107.|<a href="tutorial/107_training_from_shots.ipynb">Training from Shots: What Changes When the Simulator Stops Helping</a>|<a href="tutorial/ja/107_training_from_shots.ipynb">日本語</a>|
+|108.|<a href="tutorial/108_exchange_only_qml.ipynb">Exchange-Only Machine Learning: A Six-Spin Chain That Classifies MNIST</a>|<a href="tutorial/ja/108_exchange_only_qml.ipynb">日本語</a>|
 
 2. Optimization Algorithms (QAOA, etc.)
 --------------------

@@ -1,6 +1,8 @@
 # Changelog
 
 日本語版は [CHANGELOG.ja.md](CHANGELOG.ja.md) を参照してください。
+- `108_exchange_only_qml.ipynb` — a 6-spin Heisenberg chain driven by exchange pulses alone, with no magnetic field gradient, trained into an MNIST feature map ([arXiv:2608.29017](https://arxiv.org/abs/2608.29017)). An exchange pulse is exp(-i j (XX+YY+ZZ)) and those three terms commute, so it is **exactly** three `exp_pauli` calls -- checked here to 3e-15 against the matrix exponential, and the batched propagator used for training checked against the circuit as well. Reproduces the paper's comparison on identical PCA-12 input: classical MLP 0.9122, TE-EX full 0.9101, TE-EX with a linear readout 0.8926, pulses frozen at random 0.5176. The classical baseline wins by a fraction of a point and freezing the pulses costs forty, which is what makes the claim legible: the result is about what the hardware does not need (no gradient coil, no micromagnet), not about accuracy.
+
 
 ## 2026-08-30 — Time evolution, and a new chapter on noise
 

@@ -33,6 +33,7 @@ English version is available at [README.md](README.md).
 |105.|<a href="tutorial/ja/105_quantum_kernels.ipynb">量子カーネル：「強い」とは実際どういうことか</a>|
 |106.|<a href="tutorial/ja/106_barren_plateaus.ipynb">Barren Plateau：学習が始まる前に勾配が消えるとき</a>|
 |107.|<a href="tutorial/ja/107_training_from_shots.ipynb">ショットから学習する：シミュレータの助けが無くなると何が変わるか</a>|
+|108.|<a href="tutorial/ja/108_exchange_only_qml.ipynb">交換相互作用だけの機械学習：MNISTを分類する6スピン鎖</a>|
 
 2. 最適化アルゴリズム(QAOAなど)
 --------------------
